@@ -1,0 +1,170 @@
+
+
+<!-- Instructions:
+Assignment Task: Create a complete personal portfolio website homepage using only HTML including:
+Use proper semantic HTML5 elements throughout -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Khalid Mehmood | Portfolio</title>
+  </head>
+  <body>
+    <!-- A navigation bar with links to different sections -->
+   <header>
+     <nav >
+      <a href="/about.html">About Me</a> |
+      <a href="/education.html">Education</a> |
+      <a href="/skill.html">Skills</a> |
+      <a href="/contact.html">Contact</a>
+    </nav>
+   </header>
+   
+
+    <hr />
+    <!-- An "About Me" section with your photo and bio (minimum 3 paragraphs) -->
+
+    <section id="about">
+      <img src="/images/image.jpg" alt="image" />
+      <h2>Introduction</h2>
+      <p>
+        My name is Khalid Mehmood, and I am a Frontend Developer with a strong
+        interest in building clean, responsive, and user-friendly web
+        applications. I am currently pursuing a BS in Software Engineering from
+        IUB, where I am developing a solid foundation in web technologies and
+        software development principles.
+      </p>
+      <h2>Academic Growth</h2>
+      <p>
+        Alongside my academic journey at The Islamia University of Bahawalpur
+        (IUB), I am actively enhancing my frontend development skills by working
+        with modern technologies and best practices. I focus on creating
+        well-structured, accessible, and performance-optimized interfaces while
+        continuously learning and improving through hands-on projects.
+      </p>
+      <h2>Internship</h2>
+      <p>
+        I have recently started my internship at Code Cubics, where I am gaining
+        real-world experience, collaborating with teams, and applying my
+        frontend knowledge to practical projects. This opportunity is helping me
+        strengthen my technical skills, understand industry workflows, and grow
+        as a professional frontend developer.
+      </p>
+    </section>
+
+    <hr />
+    <!-- An "Education" section with a table showing your academic background -->
+
+    <section id="education">
+      <h2>Education</h2>
+      <table >
+        <thead>
+          <tr>
+            <th>Degree</th>
+            <th>Institution</th>
+            <th>Marks/CGPA</th>
+            <th>Percentage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Matric</td>
+            <td>MTB</td>
+            <td>1019/1100</td>
+            <td>92.64%</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <td>FSC Pre-Medical</td>
+            <td>MTB College</td>
+            <td>976/1100</td>
+            <td>88.73%</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <td>Bs Software Engineering</td>
+            <td>Islamia University Bahawalpur</td>
+            <td>3.96</td>
+            <td>--</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+    <!-- A "Skills" section with an unordered list of your skills -->
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Html</li>
+        <li>Css</li>
+        <li>Javascript</li>
+        <li>React</li>
+        <li>Geofencing</li>
+        <li>Data Entry</li>
+        <li>Tailwind css</li>
+        <li>Microsoft</li>
+      </ul>
+    </section>
+
+    <hr />
+    <!-- A "Contact Me" form with name, email, message fields, and a submit button -->
+
+    <section id="contact">
+      <h1>Contact Me</h1>
+
+      <form action="/index.html" method="post">
+        <label for="name">Name :</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter Your Name"
+          required
+        />
+        <br /><br />
+
+        <label for="email">Email :</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter Your Email"
+          required
+        />
+        <br /><br />
+
+        <label for="feedback">Feedback :</label>
+        <textarea
+          id="feedback"
+          name="feedback"
+          placeholder="Enter Your Feedback"
+          rows="4"
+          cols="30"
+          required
+        ></textarea>
+        <br /><br />
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <hr />
+    <!-- A footer with your social media links -->
+
+    <footer>
+      <p>2026 Khalid Mehmood. All Rights Reserved.</p>
+
+      <nav>
+        <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+        <a href="https://www.twitter.com" target="_blank">Twitter</a> |
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> |
+        <a href="https://www.github.com" target="_blank">GitHub</a>
+      </nav>
+    </footer>
+  </body>
+</html>
